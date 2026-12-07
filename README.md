@@ -34,7 +34,7 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 | [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
 | [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Nutrient calculator in vanilla JS with Playwright tests in CI · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
 | [Weather App](https://github.com/Veronika181/Weather-app) | OpenWeatherMap API, forecast chart, geolocation · [live demo](https://veronikaweatherapp.netlify.app/) |
-| [Portfolio website](https://github.com/Veronika181/Veronika_portfolio_website.github.io) | Responsive portfolio with Playwright E2E tests in CI |
+| [Portfolio website](https://github.com/Veronika181/Veronika181.github.io) · [live](https://veronika181.github.io/) | Responsive portfolio with Playwright E2E tests in CI |
 
 ### 📈 Learning roadmap
 
