@@ -30,7 +30,8 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 | Project | What it shows |
 |---|---|
 | [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
-| [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | My own Selenium + Python test project for the e-dálnice website |
+| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, CI in Chrome and Firefox |
+| [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | The same scenarios in Selenium + Python + pytest |
 | [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
 | [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Nutrient calculator in vanilla JS with Playwright tests in CI · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
 | [Weather App](https://github.com/Veronika181/Weather-app) | OpenWeatherMap API, forecast chart, geolocation · [live demo](https://veronikaweatherapp.netlify.app/) |
