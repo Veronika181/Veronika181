@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Veronika Ondrušová
 
-**QA Automation Engineer** · Selenium · Java · Playwright · API Testing · CI/CD
+**QA Automation Engineer** · Selenium · Java · Playwright · API Testing · Performance · AI in testing · CI/CD
 
 I build stable, maintainable automated tests for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. Before that I did manual testing of iOS and web banking apps at Creditas Bank.
 
@@ -15,14 +15,16 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 
 ### 🛠️ Skills
 
-[![Skills](https://skillicons.dev/icons?i=java,selenium,ts,js,py,postman,githubactions,jenkins,git,idea,vscode,html,css)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,selenium,ts,js,py,postman,docker,githubactions,jenkins,git,idea,vscode,html,css)](https://skillicons.dev)
 
 | Area | Tools |
 |---|---|
 | UI automation | Selenium WebDriver (Java, Python), Playwright (TypeScript, JavaScript) |
 | Test frameworks | TestNG, JUnit, pytest, Page Object Model |
 | API testing | REST Assured, Postman, Newman, JSON Schema |
-| CI/CD & reporting | GitHub Actions, Jenkins, Allure |
+| Performance testing | k6 (load, spike, thresholds) |
+| AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
+| CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
 | Other | Git, JIRA, Kibana, HTML/CSS/JS |
 
 ### 📌 Featured projects
@@ -30,8 +32,10 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 | Project | What it shows |
 |---|---|
 | [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
-| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, CI in GitHub Actions · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
+| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), CI in GitHub Actions · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
 | [rest-assured-api-tests](https://github.com/Veronika181/rest-assured-api-tests) | API tests in Java: REST Assured + TestNG, auth, CRUD, JSON Schema, negative security tests, CI · [Allure report](https://veronika181.github.io/rest-assured-api-tests/) |
+| [claude-test-assistant](https://github.com/Veronika181/claude-test-assistant) | AI in testing: Claude designs test cases from user stories (positive, negative, boundary), and pytest tests the AI output itself: structured output, quality rules, LLM-as-judge, evals in CI |
+| [k6-performance-tests](https://github.com/Veronika181/k6-performance-tests) | Performance tests in k6: smoke, load (two parallel scenarios) and spike tests, SLO thresholds, functional checks under load · [HTML reports](https://veronika181.github.io/k6-performance-tests/) |
 | [postman-api-tests](https://github.com/Veronika181/postman-api-tests) | Postman collections run by Newman in CI: data-driven tests, JSON Schema, documented API bugs · [HTML report](https://veronika181.github.io/postman-api-tests/) |
 | [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | The same scenarios in Selenium + Python + pytest |
 | [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
