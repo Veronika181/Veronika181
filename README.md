@@ -1,57 +1,47 @@
-👋 Hi, I'm Veronika Ondrušová
+## 👋 Hi, I'm Veronika Ondrušová
 
-👩‍💻 About Me
+**QA Automation Engineer** · Selenium · Java · Playwright · API Testing · CI/CD
 
-I'm Veronika Ondrušová, a passionate QA tester with a growing interest in frontend development. My journey in tech is fueled by my commitment to ensuring software quality and my curiosity for creating intuitive user interfaces. I thrive in roles that allow me to combine meticulous testing with creative frontend work.
+I build stable, maintainable automated tests for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. Before that I did manual testing of iOS and web banking apps at Creditas Bank.
 
+🌐 **Portfolio:** [veronikaobrtelova.netlify.app](https://veronikaobrtelova.netlify.app)
 
-🌟 My Portfolio
+### 🧪 How I approach test automation
 
-Explore my work and projects:
+- **Risk first:** automate critical user journeys and frequent regressions before anything else.
+- **Maintainable structure:** Page Object Model and reusable components.
+- **Stable tests:** explicit waits instead of fixed sleeps, independent test data.
+- **Fast feedback:** tests run in CI on every change.
 
-[![My Skills](https://skillicons.dev/icons?i=github)](https://veronikaobrtelova.netlify.app)
+### 🛠️ Skills
 
-🚀 Skills
+[![Skills](https://skillicons.dev/icons?i=java,selenium,ts,js,py,postman,githubactions,jenkins,git,idea,vscode,html,css)](https://skillicons.dev)
 
-I’m skilled in a variety of tools and technologies that I use to ensure software quality and build engaging user interfaces:
+| Area | Tools |
+|---|---|
+| UI automation | Selenium WebDriver (Java, Python), Playwright (TypeScript, JavaScript) |
+| Test frameworks | TestNG, JUnit, pytest, Page Object Model |
+| API testing | Postman |
+| CI/CD | GitHub Actions, Jenkins |
+| Other | Git, JIRA, Kibana, HTML/CSS/JS |
 
-[![My Skills](https://skillicons.dev/icons?i=pycharm,vscode,python,selenium,html,css,js)](https://skillicons.dev)
+### 📌 Featured projects
 
-Tools:
+| Project | What it shows |
+|---|---|
+| [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
+| [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | My own Selenium + Python test project for the e-dálnice website |
+| [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
+| [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Nutrient calculator in vanilla JS with Playwright tests in CI · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
+| [Weather App](https://github.com/Veronika181/Weather-app) | OpenWeatherMap API, forecast chart, geolocation · [live demo](https://veronikaweatherapp.netlify.app/) |
+| [Portfolio website](https://github.com/Veronika181/Veronika_portfolio_website.github.io) | Responsive portfolio with Playwright E2E tests in CI |
 
-PyCharm and VS Code: My preferred environments for scripting, testing, and development.
-Selenium: For automating web applications and ensuring flawless user experiences.
-Languages & Technologies:
-Python: My go-to language for scripting, testing, and automation.
-HTML/CSS/JavaScript: Core technologies I use to build and test frontend interfaces.
+### 📈 Learning roadmap
 
-📈 My Roadmap Progress
+[![roadmap.sh](https://roadmap.sh/card/tall/6543d8c14352f418f80d3349?variant=dark)](https://roadmap.sh)
 
-I’m committed to continuous learning, especially in the areas of frontend development and QA:
-https://roadmap.sh/card/tall/6543d8c14352f418f80d3349?variant=dark
-(https://roadmap.sh)
+### 📬 Let's connect
 
+Open to QA Automation Engineer roles.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-📬 Let's Connect
-
-I'm always open to connecting with like-minded professionals and potential employers. Feel free to reach out:
-
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-obrtelov%C3%A1/)
-[![My Skills](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=veronika.obrtelova181@gmail.com)
-
-
-
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-obrtelov%C3%A1/) [![Email](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=veronika.obrtelova181@gmail.com)
