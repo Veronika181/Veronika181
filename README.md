@@ -21,8 +21,8 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 |---|---|
 | UI automation | Selenium WebDriver (Java, Python), Playwright (TypeScript, JavaScript) |
 | Test frameworks | TestNG, JUnit, pytest, Page Object Model |
-| API testing | Postman |
-| CI/CD | GitHub Actions, Jenkins |
+| API testing | REST Assured, Postman, Newman, JSON Schema |
+| CI/CD & reporting | GitHub Actions, Jenkins, Allure |
 | Other | Git, JIRA, Kibana, HTML/CSS/JS |
 
 ### 📌 Featured projects
@@ -30,7 +30,9 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 | Project | What it shows |
 |---|---|
 | [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
-| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, CI in GitHub Actions |
+| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, CI in GitHub Actions · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
+| [rest-assured-api-tests](https://github.com/Veronika181/rest-assured-api-tests) | API tests in Java: REST Assured + TestNG, auth, CRUD, JSON Schema, negative security tests, CI · [Allure report](https://veronika181.github.io/rest-assured-api-tests/) |
+| [postman-api-tests](https://github.com/Veronika181/postman-api-tests) | Postman collections run by Newman in CI: data-driven tests, JSON Schema, documented API bugs · [HTML report](https://veronika181.github.io/postman-api-tests/) |
 | [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | The same scenarios in Selenium + Python + pytest |
 | [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
 | [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Nutrient calculator in vanilla JS with Playwright tests in CI · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
