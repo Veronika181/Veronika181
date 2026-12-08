@@ -2,7 +2,7 @@
 
 **QA Engineer** · Manual & Automated Testing · Selenium · Java · Playwright · API Testing · Performance · AI in testing · CI/CD
 
-I build stable, maintainable automated tests for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I did manual testing of iOS and web banking apps at Creditas Bank.
+I combine thorough manual testing (test design, exploratory testing, SQL data checks) with stable, maintainable test automation for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I did manual testing of iOS and web banking apps at Creditas Bank.
 
 🌐 **Portfolio:** [veronika181.github.io](https://veronika181.github.io/)
 
