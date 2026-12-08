@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Veronika Ondrušová
 
-**QA Automation Engineer** · Selenium · Java · Playwright · API Testing · Performance · AI in testing · CI/CD
+**QA Engineer** · Manual & Automated Testing · Selenium · Java · Playwright · API Testing · Performance · AI in testing · CI/CD
 
 I build stable, maintainable automated tests for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I did manual testing of iOS and web banking apps at Creditas Bank.
 
@@ -49,6 +49,6 @@ I build stable, maintainable automated tests for web applications. At **O2 IT Se
 
 ### 📬 Let's connect
 
-Open to QA Automation Engineer roles.
+Open to QA Engineer roles (manual & automated testing).
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-ondrusova/) [![Email](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=veronika.obrtelova181@gmail.com)
