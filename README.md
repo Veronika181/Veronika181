@@ -1,8 +1,8 @@
 ## 👋 Hi, I'm Veronika Ondrušová
 
-**QA Engineer** · Manual & Automated Testing · Selenium · Java · Playwright · API Testing · Performance · AI in testing · CI/CD
+**QA Engineer** · Manual & Automated Testing · Banking & Payments (SEPA, SWIFT) · Selenium · Java · Playwright · API Testing · SQL · AI in testing · CI/CD
 
-I combine thorough manual testing (test design, exploratory testing, SQL data checks) with stable, maintainable test automation for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I did manual testing of iOS and web banking apps at Creditas Bank.
+I combine thorough manual testing (test design, exploratory testing, SQL data checks) with stable, maintainable test automation for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I tested iOS and web banking apps at Creditas Bank: domestic, SEPA and SWIFT payments, with log analysis in Kibana.
 
 🌐 **Portfolio:** [veronika181.github.io](https://veronika181.github.io/)
 
@@ -21,16 +21,19 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 |---|---|
 | UI automation | Selenium WebDriver (Java, Python), Playwright (TypeScript, JavaScript) |
 | Test frameworks | TestNG, JUnit, pytest, Page Object Model |
-| API testing | REST Assured, Postman, Newman, JSON Schema |
+| API testing | REST Assured, Postman, Newman, JSON Schema, SoapUI, SOAP/WSDL |
+| Banking & payments | SEPA (SCT, SCT Inst), SWIFT, ISO 20022 XML (pain.001, pacs.002), XSD, XPath, Kafka |
 | Performance testing | k6 (load, spike, thresholds) |
 | AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
 | CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
-| Other | Git, JIRA, Kibana, HTML/CSS/JS |
+| Data & logs | SQL, Kibana |
+| Other | Git, JIRA, Azure DevOps, HTML/CSS/JS |
 
 ### 📌 Featured projects
 
 | Project | What it shows |
 |---|---|
+| [payment-api-tests](https://github.com/Veronika181/payment-api-tests) | Payment testing: a simulated SEPA payment service tested over REST, ISO 20022 XML (XSD, XPath), SOAP and Kafka, with SQL checks, Xray-style test cases and CI. An XXE test found a real defect |
 | [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
 | [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), CI in GitHub Actions · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
 | [manual-testing-edalnice](https://github.com/Veronika181/manual-testing-edalnice) | Manual testing of edalnice.gov.cz: test plan, 20 test cases, real bug reports, summary report · SQL data-quality checks (joins, self-join, NOT EXISTS, transactions) on a model e-shop database, run by pytest in CI |
