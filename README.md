@@ -25,7 +25,7 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | Banking & payments | SEPA (SCT, SCT Inst), SWIFT, ISO 20022 XML (pain.001, pacs.002), XSD, XPath, Kafka |
 | Performance testing | k6 (load, spike, thresholds) |
 | AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
-| CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
+| CI/CD & reporting | GitHub Actions, GitLab CI, Jenkins, Docker, Selenium Grid, Allure |
 | Data & logs | SQL, Kibana |
 | Other | Git, JIRA, Azure DevOps, HTML/CSS/JS |
 
@@ -33,7 +33,7 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 
 | Project | What it shows |
 |---|---|
-| [payment-api-tests](https://github.com/Veronika181/payment-api-tests) | Payment testing: a simulated SEPA payment service tested over REST, ISO 20022 XML (XSD, XPath), SOAP and Kafka, with SQL checks, Xray-style test cases and CI. An XXE test found a real defect |
+| [payment-api-tests](https://github.com/Veronika181/payment-api-tests) | Payment testing: a simulated SEPA payment service tested over REST, ISO 20022 XML (XSD, XPath), SOAP and Kafka, with SQL checks, a risk-based test strategy, Xray-style test cases and CI in GitHub Actions and GitLab CI. An XXE test found a real defect |
 | [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
 | [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), CI in GitHub Actions · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
 | [manual-testing-edalnice](https://github.com/Veronika181/manual-testing-edalnice) | Manual testing of edalnice.gov.cz: test plan, 20 test cases, real bug reports, summary report · SQL data-quality checks (joins, self-join, NOT EXISTS, transactions) on a model e-shop database, run by pytest in CI |
