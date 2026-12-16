@@ -17,16 +17,16 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 
 ### 🛠️ Skills
 
-[![Skills](https://skillicons.dev/icons?i=java,selenium,ts,js,py,postman,docker,githubactions,jenkins,git,idea,vscode,html,css)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,selenium,ts,js,py,postman,jenkins,git,idea,vscode,html,css)](https://skillicons.dev)
 
 | Area | Tools |
 |---|---|
 | UI automation | Selenium WebDriver (Java, Python), Playwright (TypeScript, JavaScript) |
 | Test frameworks | TestNG, JUnit, pytest, Page Object Model |
-| API testing | REST Assured, Postman, Newman, JSON Schema, SoapUI, SOAP/WSDL |
+| API testing | REST Assured, Postman, SoapUI, SOAP/WSDL |
 | Banking & payments | SEPA (SCT, SCT Inst), SWIFT |
 | AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
-| CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
+| CI/CD | Jenkins |
 | Data & logs | SQL, Kibana |
 | Other | Git, Sourcetree, JIRA, Azure DevOps, HTML/CSS/JS |
 
