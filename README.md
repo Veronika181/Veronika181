@@ -22,10 +22,10 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | UI automation | Selenium WebDriver (Java, Python), Playwright (TypeScript, JavaScript) |
 | Test frameworks | TestNG, JUnit, pytest, Page Object Model |
 | API testing | REST Assured, Postman, Newman, JSON Schema, SoapUI, SOAP/WSDL |
-| Banking & payments | SEPA (SCT, SCT Inst), SWIFT, ISO 20022 XML (pain.001, pacs.002), XSD, XPath |
+| Banking & payments | SEPA (SCT, SCT Inst), SWIFT |
 | Performance testing | k6 (load, spike, thresholds) |
 | AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
-| CI/CD & reporting | GitHub Actions, GitLab CI, Jenkins, Docker, Selenium Grid, Allure |
+| CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
 | Data & logs | SQL, Kibana |
 | Other | Git, JIRA, Azure DevOps, HTML/CSS/JS |
 
