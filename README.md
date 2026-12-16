@@ -25,7 +25,6 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | Test frameworks | TestNG, JUnit, pytest, Page Object Model |
 | API testing | REST Assured, Postman, Newman, JSON Schema, SoapUI, SOAP/WSDL |
 | Banking & payments | SEPA (SCT, SCT Inst), SWIFT |
-| Performance testing | k6 (load, spike, thresholds) |
 | AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
 | CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
 | Data & logs | SQL, Kibana |
@@ -41,7 +40,6 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | [manual-testing-edalnice](https://github.com/Veronika181/manual-testing-edalnice) | Manual testing of edalnice.gov.cz: test plan, 20 test cases, real bug reports, summary report · SQL data-quality checks (joins, self-join, NOT EXISTS, transactions) on a model e-shop database, run by pytest in CI |
 | [rest-assured-api-tests](https://github.com/Veronika181/rest-assured-api-tests) | API tests in Java: REST Assured + TestNG, auth, CRUD, JSON Schema, negative security tests, CI · [Allure report](https://veronika181.github.io/rest-assured-api-tests/) |
 | [claude-test-assistant](https://github.com/Veronika181/claude-test-assistant) | AI in testing: Claude designs test cases from user stories (positive, negative, boundary), and pytest tests the AI output itself: structured output, quality rules, LLM-as-judge, evals in CI |
-| [k6-performance-tests](https://github.com/Veronika181/k6-performance-tests) | Performance tests in k6: smoke, load (two parallel scenarios) and spike tests, SLO thresholds, functional checks under load · [HTML reports](https://veronika181.github.io/k6-performance-tests/) |
 | [postman-api-tests](https://github.com/Veronika181/postman-api-tests) | Postman collections run by Newman in CI: data-driven tests, JSON Schema, documented API bugs · [HTML report](https://veronika181.github.io/postman-api-tests/) |
 | [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | The same scenarios in Selenium + Python + pytest |
 | [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
