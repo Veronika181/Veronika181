@@ -1,8 +1,10 @@
+<p align="center"><img src="assets/banner.png" alt="Veronika Ondrušová – QA Engineer" width="100%"></p>
+
 ## 👋 Hi, I'm Veronika Ondrušová
 
 **QA Engineer** · Manual & Automated Testing · Banking & Payments (SEPA, SWIFT) · Selenium · Java · Playwright · API Testing · SQL · AI in testing · CI/CD
 
-I combine thorough manual testing (test design, exploratory testing, SQL data checks) with stable, maintainable test automation for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I tested iOS and web banking apps at Creditas Bank: domestic, SEPA and SWIFT payments, with log analysis in Kibana.
+I combine thorough manual testing (test design, exploratory testing, SQL data checks) with stable, maintainable test automation for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I tested iOS, Android and web banking apps at Creditas Bank: domestic, SEPA and SWIFT payments, with log analysis in Kibana.
 
 🌐 **Portfolio:** [veronika181.github.io](https://veronika181.github.io/)
 
@@ -47,12 +49,8 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | [Weather App](https://github.com/Veronika181/Weather-app) | OpenWeatherMap API, forecast chart, geolocation · [live demo](https://veronikaweatherapp.netlify.app/) |
 | [Portfolio website](https://github.com/Veronika181/Veronika181.github.io) · [live](https://veronika181.github.io/) | Responsive portfolio with Playwright E2E tests in CI |
 
-### 📈 Learning roadmap
-
-[![roadmap.sh](https://roadmap.sh/card/tall/6543d8c14352f418f80d3349?variant=dark)](https://roadmap.sh)
-
 ### 📬 Let's connect
 
 Open to QA Engineer roles (manual & automated testing).
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-ondrusova/) [![Email](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=veronika.obrtelova181@gmail.com)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-ondrusova/) [![Email](https://img.shields.io/badge/Email-me-8b6cf0?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:)
