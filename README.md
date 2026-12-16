@@ -27,7 +27,7 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | AI in testing | Claude API: test design from user stories, testing LLM output (evals, LLM-as-judge) |
 | CI/CD & reporting | GitHub Actions, Jenkins, Docker, Selenium Grid, Allure |
 | Data & logs | SQL, Kibana |
-| Other | Git, JIRA, Azure DevOps, HTML/CSS/JS |
+| Other | Git, Sourcetree, JIRA, Azure DevOps, HTML/CSS/JS |
 
 ### 📌 Featured projects
 
