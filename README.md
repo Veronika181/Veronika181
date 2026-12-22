@@ -44,6 +44,7 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 | [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | The same scenarios in Selenium + Python + pytest |
 | [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
 | [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Nutrient calculator in vanilla JS with Playwright tests in CI · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
+| [Meal Planner](https://github.com/Veronika181/jidelnicek) | Offline-ready meal planner in vanilla JS, built with an AI assistant (Claude), with Playwright + TypeScript tests in CI: shopping list, charts, accessibility, offline mode · [live demo](https://veronika181.github.io/jidelnicek/) |
 | [Weather App](https://github.com/Veronika181/Weather-app) | OpenWeatherMap API, forecast chart, geolocation · [live demo](https://veronikaweatherapp.netlify.app/) |
 | [Portfolio website](https://github.com/Veronika181/Veronika181.github.io) · [live](https://veronika181.github.io/) | Responsive portfolio with Playwright E2E tests in CI |
 
