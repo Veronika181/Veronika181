@@ -4,16 +4,19 @@
 
 **QA Engineer** · Manual & Automated Testing · Banking & Payments (SEPA, SWIFT) · Selenium · Java · Playwright · API Testing · SQL · AI in testing · CI/CD
 
-I combine thorough manual testing (test design, exploratory testing, SQL data checks) with stable, maintainable test automation for web applications. At **O2 IT Services** I test LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, with Java and Selenium, and I work with Playwright. I recently started writing automated tests with an AI assistant (Claude) and using it to analyse and fix failing tests. Before that I tested iOS, Android and web banking apps at Creditas Bank: domestic, SEPA and SWIFT payments, with log analysis in Kibana.
+I test web and mobile apps by hand and with automated tests. I check the UI, the API and the data in the database, and I write clear bug reports.
+
+I work at **O2 IT Services** on LPIS, the map system of the Czech Ministry of Agriculture. I write automated tests in Java and Selenium, work with Playwright, and use AI (Claude) to write and fix tests. Before that I tested mobile and web banking at Creditas Bank: domestic, SEPA and SWIFT payments.
 
 🌐 **Portfolio:** [veronika181.github.io](https://veronika181.github.io/)
 
 ### 🧪 How I approach test automation
 
-- **Risk first:** automate critical user journeys and frequent regressions before anything else.
-- **Maintainable structure:** Page Object Model and reusable components.
-- **Stable tests:** explicit waits instead of fixed sleeps, independent test data.
-- **Fast feedback:** tests run in CI on every change.
+- **Risk first:** I automate the most important user steps first.
+- **Easy to maintain:** when the page changes, I fix the test in one place.
+- **Stable tests:** a failed test should mean a real problem.
+- **Fast feedback:** tests run on every change, not only before a release.
+- **Clear reports:** every bug has steps, expected and actual result, and evidence.
 
 ### 🛠️ Skills
 
@@ -32,24 +35,24 @@ I combine thorough manual testing (test design, exploratory testing, SQL data ch
 
 ### 📌 Featured projects
 
-| Project | What it shows |
+| Project | What it is |
 |---|---|
-| [payment-api-tests](https://github.com/Veronika181/payment-api-tests) | Payment testing: a simulated SEPA payment service tested over REST, ISO 20022 XML (XSD, XPath), SOAP and Kafka, with SQL checks, a risk-based test strategy, Xray-style test cases and CI in GitHub Actions and GitLab CI. An XXE test found a real defect |
-| [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Playwright + TypeScript suite for my portfolio: page objects, fixtures, accessibility, SEO, performance and responsive tests, CI |
-| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | My own Selenium + Java + TestNG framework: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), CI in GitHub Actions · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
-| [manual-testing-edalnice](https://github.com/Veronika181/manual-testing-edalnice) | Manual testing of edalnice.gov.cz: test plan, 20 test cases, real bug reports, summary report · SQL data-quality checks (joins, self-join, NOT EXISTS, transactions) on a model e-shop database, run by pytest in CI |
-| [rest-assured-api-tests](https://github.com/Veronika181/rest-assured-api-tests) | API tests in Java: REST Assured + TestNG, auth, CRUD, JSON Schema, negative security tests, CI · [Allure report](https://veronika181.github.io/rest-assured-api-tests/) |
-| [claude-test-assistant](https://github.com/Veronika181/claude-test-assistant) | AI in testing: Claude designs test cases from user stories (positive, negative, boundary), and pytest tests the AI output itself: structured output, quality rules, LLM-as-judge, evals in CI |
-| [postman-api-tests](https://github.com/Veronika181/postman-api-tests) | Postman collections run by Newman in CI: data-driven tests, JSON Schema, documented API bugs · [HTML report](https://veronika181.github.io/postman-api-tests/) |
-| [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | The same scenarios in Selenium + Python + pytest |
-| [Playwright_project](https://github.com/Veronika181/Playwright_project) | Playwright E2E and API tests, page objects, Cucumber (course project) |
-| [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Nutrient calculator in vanilla JS with Playwright tests in CI · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
-| [Meal Planner](https://github.com/Veronika181/jidelnicek) | Offline-ready meal planner in vanilla JS, built with an AI assistant (Claude), with Playwright + TypeScript tests in CI: shopping list, charts, accessibility, offline mode · [live demo](https://veronika181.github.io/jidelnicek/) |
-| [Weather App](https://github.com/Veronika181/Weather-app) | OpenWeatherMap API, forecast chart, geolocation · [live demo](https://veronikaweatherapp.netlify.app/) |
-| [Portfolio website](https://github.com/Veronika181/Veronika181.github.io) · [live](https://veronika181.github.io/) | Responsive portfolio with Playwright E2E tests in CI |
+| [payment-api-tests](https://github.com/Veronika181/payment-api-tests) | Tests of a simulated bank service: SEPA and instant payments, limits, duplicates and blocked accounts |
+| [PortfolioTests](https://github.com/Veronika181/PortfolioTests) | Automated tests of my portfolio website, every morning and after every change, in 5 browser setups |
+| [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) | Automated tests of the Czech motorway vignette website in Java · [Allure report](https://veronika181.github.io/selenium-java-edalnice/) |
+| [manual-testing-edalnice](https://github.com/Veronika181/manual-testing-edalnice) | Manual testing of the vignette website: test plan, 20 test cases, two real bugs, final report. Also 11 SQL data checks |
+| [rest-assured-api-tests](https://github.com/Veronika181/rest-assured-api-tests) | API tests of a hotel booking demo service in Java · [Allure report](https://veronika181.github.io/rest-assured-api-tests/) |
+| [claude-test-assistant](https://github.com/Veronika181/claude-test-assistant) | Claude writes test cases from a user story, and automated tests check the quality of its answers |
+| [postman-api-tests](https://github.com/Veronika181/postman-api-tests) | API tests in Postman that run automatically, with a list of the bugs found · [HTML report](https://veronika181.github.io/postman-api-tests/) |
+| [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | Automated tests of the same vignette website, written in Python |
+| [Playwright_project](https://github.com/Veronika181/Playwright_project) | Tests of web pages and APIs, written during a Udemy course |
+| [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Daily calories, grams per meal and a shopping list · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
+| [Meal Planner](https://github.com/Veronika181/jidelnicek) | Weekly meal planner that works offline, built with AI (Claude) · [live demo](https://veronika181.github.io/jidelnicek/) |
+| [Weather App](https://github.com/Veronika181/Weather-app) | Current weather and forecast for any city · [live demo](https://veronikaweatherapp.netlify.app/) |
+| [Portfolio website](https://github.com/Veronika181/Veronika181.github.io) · [live](https://veronika181.github.io/) | My portfolio, with its own automated tests |
 
 ### 📬 Let's connect
 
 Open to QA Engineer roles (manual & automated testing).
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-ondrusova/) [![Email](https://img.shields.io/badge/Email-me-8b6cf0?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/veronika-ondrusova/) [![Email](https://img.shields.io/badge/Email-me-8b6cf0?style=for-the-badge&logo=maildotru&logoColor=white)](https://veronika181.github.io/#contact)
