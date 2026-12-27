@@ -45,11 +45,10 @@ I work at **O2 IT Services** on LPIS, the map system of the Czech Ministry of Ag
 | [claude-test-assistant](https://github.com/Veronika181/claude-test-assistant) | Claude writes test cases from a user story, and automated tests check the quality of its answers |
 | [postman-api-tests](https://github.com/Veronika181/postman-api-tests) | API tests in Postman that run automatically, with a list of the bugs found · [HTML report](https://veronika181.github.io/postman-api-tests/) |
 | [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) | Automated tests of the same vignette website, written in Python |
-| [Playwright_project](https://github.com/Veronika181/Playwright_project) | Tests of web pages and APIs, written during a Udemy course |
-| [Calorie Calculator](https://github.com/Veronika181/--Calorie-calculator-app--) | Daily calories, grams per meal and a shopping list · [live demo](https://veronika181.github.io/--Calorie-calculator-app--/) |
-| [Meal Planner](https://github.com/Veronika181/jidelnicek) | Weekly meal planner that works offline, built with AI (Claude) · [live demo](https://veronika181.github.io/jidelnicek/) |
-| [Weather App](https://github.com/Veronika181/Weather-app) | Current weather and forecast for any city · [live demo](https://veronikaweatherapp.netlify.app/) |
-| [Portfolio website](https://github.com/Veronika181/Veronika181.github.io) · [live](https://veronika181.github.io/) | My portfolio, with its own automated tests |
+
+**My apps:** [Calorie Calculator](https://veronika181.github.io/--Calorie-calculator-app--/) ([code](https://github.com/Veronika181/--Calorie-calculator-app--)) · [Meal Planner](https://veronika181.github.io/jidelnicek/) ([code](https://github.com/Veronika181/jidelnicek)), built with AI (Claude) · [Weather App](https://veronikaweatherapp.netlify.app/) ([code](https://github.com/Veronika181/Weather-app)) · [Portfolio website](https://veronika181.github.io/) ([code](https://github.com/Veronika181/Veronika181.github.io))
+
+**Course project:** [Playwright_project](https://github.com/Veronika181/Playwright_project), tests of web pages and APIs from a Udemy course
 
 ### 📬 Let's connect
 
