@@ -48,6 +48,8 @@ I work at **O2 IT Services** on LPIS, the map system of the Czech Ministry of Ag
 
 **My apps:** [Calorie Calculator](https://veronika181.github.io/--Calorie-calculator-app--/) ([code](https://github.com/Veronika181/--Calorie-calculator-app--)) · [Meal Planner](https://veronika181.github.io/jidelnicek/) ([code](https://github.com/Veronika181/jidelnicek)), built with AI (Claude) · [Weather App](https://veronikaweatherapp.netlify.app/) ([code](https://github.com/Veronika181/Weather-app)) · [Portfolio website](https://veronika181.github.io/) ([code](https://github.com/Veronika181/Veronika181.github.io))
 
+**Practice project:** [playwright-practice](https://github.com/Veronika181/playwright-practice), five Playwright tests for a small bank page, made with AI hints while learning
+
 **Course project:** [Playwright_project](https://github.com/Veronika181/Playwright_project), tests of web pages and APIs from a Udemy course
 
 ### 📬 Let's connect
